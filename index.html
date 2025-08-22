@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task - 3 cars</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="d-flex justify-content-center">
+        <p id="tit" class="display-1 text-center p-3 mb-5 bg-primary text-white rounded-4 fw-bold" style="width: 500px;">
+            Car Price
+        </p>
+    </div>
+    <div class="container">
+        <form class="row">
+            <div class="col col-lg-4 col-md-6 col-sm-12">
+                <label for="car-status" class="fw-bold text-primary mb-2">Car Status</label>
+                <select class="form-select" id="car-status">
+                    <option>New</option>
+                    <option>Used</option>
+                </select>
+            </div>
+
+            <div class="col col-lg-4 col-md-6 col-sm-12">
+                <label class="fw-bold text-primary mb-2" for="car-price">Car Price 
+                <span class="text-muted ms-1 fw-bold">(EGP)</span>
+                </label>
+                <input placeholder="Ex: 800,000" class="form-control" id="car-price">
+            </div>
+            
+            <div class="col col-lg-4 col-md-6 col-sm-12">
+                <label class="fw-bold text-primary mb-2" for="down-payment">Down Payment
+                </label>
+                <span class="text-muted ms-1 fw-bold">(EGP)</span>
+                <input placeholder="Ex: 200,000" class="form-control" id="down-payment">
+            </div>
+            <div class="mt-3 mb-3 fw-bold text-primary">Number of Payments</div>
+
+            
+
+            <div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" value="12" autocomplete="off" checked>
+                <label class="btn btn-outline-primary fw-bold" for="btnradio1">12</label>
+
+                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" value="24" autocomplete="off">
+                <label class="btn btn-outline-primary fw-bold" for="btnradio2">24</label>
+
+                <input type="radio" class="btn-check" name="btnradio" id="btnradio3" value="36" autocomplete="off">
+                <label class="btn btn-outline-primary fw-bold" for="btnradio3">36</label>
+
+                <input type="radio" class="btn-check" name="btnradio" id="btnradio4" value="48" autocomplete="off">
+                <label class="btn btn-outline-primary fw-bold" for="btnradio4">48</label>
+
+                <input type="radio" class="btn-check" name="btnradio" id="btnradio5" value="60" autocomplete="off">
+                <label class="btn btn-outline-primary fw-bold" for="btnradio5">60</label>
+            </div>
+
+        </form>
+        
+        <hr>
+        <div class="card w-100 mt-5" style="background-color: rgb(234, 245, 255);">
+            <div class="card-body">
+                <h5 class="card-title display-6 text-center text-primary rounded-4 fw-bold">Monthly installment amount</h5>
+                <p class="card-text">
+                    <ul>
+                        <li class="text-muted ms-3">Less interest</li>
+                        <li class="text-muted ms-3">Repayment period starts from 1 to 5 years</li>
+                        <li class="text-muted ms-3">The possibility of full or partial payment without expenses</li>
+                    </ul>
+                </p>
+                
+                <div class="bg-white w-100 d-flex justify-content-between align-items-center p-2">
+                    <div>
+                        <span id="result" class="fw-bold">00.00</span>
+                        <span class="text-muted ms-1 fw-bold">EGP</span>
+                    </div>
+
+                    <div id="on-month" class="bg-light p-2 fw-bold">
+                        12 Month
+                    </div>
+                </div>
+
+
+                <div class="d-flex justify-content-center">
+                <a class="btn btn-warning text-white fw-bold w-50">Proceed NOW!</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
